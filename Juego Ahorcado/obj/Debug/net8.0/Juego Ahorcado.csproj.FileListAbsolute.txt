@@ -1,0 +1,14 @@
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.AssemblyInfoInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.AssemblyInfo.cs
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.csproj.CoreCompileInputs.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\bin\Debug\net8.0\Juego Ahorcado.exe
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\bin\Debug\net8.0\Juego Ahorcado.deps.json
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\bin\Debug\net8.0\Juego Ahorcado.runtimeconfig.json
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\bin\Debug\net8.0\Juego Ahorcado.dll
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\bin\Debug\net8.0\Juego Ahorcado.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.dll
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\refint\Juego Ahorcado.dll
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.pdb
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\Juego Ahorcado.genruntimeconfig.cache
+C:\Users\JOHANNA\Desktop\proyectos C#\Juego Ahorcado\Juego Ahorcado\obj\Debug\net8.0\ref\Juego Ahorcado.dll
